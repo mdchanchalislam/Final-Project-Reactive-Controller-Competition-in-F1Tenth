@@ -1,0 +1,17 @@
+bridge:
+  ros__parameters:
+    num_agent: 1
+    agent_names: [ego_racecar]
+    scan_topics: [/scan]
+    drive_topics: [/drive]
+    odom_topics: [/ego_racecar/odom]
+    spawn_x: [0.2264]
+    spawn_y: [0.0221]
+    spawn_yaw: [-3.0561]
+    scan_distance_to_base_link: 0.0
+    scan_fov: 4.7
+    scan_beams: 1080
+    map_path: /home/khan/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Sepang_obs_map
+    map_img_ext: .png
+    sim_speedup: 1.0
+    kb_teleop: false

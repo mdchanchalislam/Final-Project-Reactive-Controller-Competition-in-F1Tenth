@@ -1,0 +1,18 @@
+bridge:
+  ros__parameters:
+    num_agent: 4
+    agent_names: [ego_racecar, opp_racecar, car3_racecar, car4_racecar]
+    scan_topics: [/scan, /opp_scan, /car3_scan, /car4_scan]
+    drive_topics: [/drive, /opp_drive, /car3_drive, /car4_drive]
+    odom_topics: [/ego_racecar/odom, /opp_racecar/odom, /car3_racecar/odom, /car4_racecar/odom]
+    # Four consecutive starting points spaced 5.0 m apart along Sepang (ego at rear).
+    spawn_x: [0.2264, -4.7556, -9.7370, -14.7196]
+    spawn_y: [0.0221, -0.4008, -0.8316, -1.2471]
+    spawn_yaw: [-3.0561, -3.0523, -3.0649, -3.0480]
+    scan_distance_to_base_link: 0.0
+    scan_fov: 4.7
+    scan_beams: 1080
+    map_path: /home/khan/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Sepang_map
+    map_img_ext: .png
+    sim_speedup: 1.0
+    kb_teleop: false
